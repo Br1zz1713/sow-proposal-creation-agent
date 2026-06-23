@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+build
+data/knowledge/*
+!data/knowledge/.gitkeep
+.env*
+.DS_Store
+submission
